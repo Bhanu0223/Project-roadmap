@@ -1,0 +1,10 @@
+#step:1. ***Terraform*** 
+# AWS system manager- Instead of searching for IDs manually, use the AWS SSM Public Parameter Store. This alias always points to the newest version - instead of typing Manually AMI ID we cab use AWS SSM Public Parameter Store
+# Path: /aws/service/ami-amazon-linux-latest/amzn2-ami-hvm-x86_64-gp2
+# for Ububtu we can find in Ubuntu documentation- https://documentation.ubuntu.com/aws/aws-how-to/instances/find-ubuntu-images/
+# Path: /aws/service/canonical/ubuntu/server/24.04/stable/current/amd64/hvm/ebs-gp3/ami-id
+
+
+#step:2. here we used to install dependencies shell script 
+#step:3. create docker file for nginx install
+#step:4. Where jenkins build the Docker image and run the appa
